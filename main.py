@@ -54,7 +54,7 @@ def fridge_credit() -> str:  # the punchline slice, kept separate on purpose
 
 def main() -> None:
     assert shouting_irony_intact(ENTRY), "the shouting irony must hold"
-    assert fridge_credit() == "SENT FROM MY FRIDGE"
+    assert fridge_credit() == "SENT FROM MY FRIDGE"  # never trim the credit
     out = Path("/output/entry.txt")
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(ENTRY + "\n", encoding="utf-8")
